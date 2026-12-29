@@ -1,25 +1,3 @@
-SHOW TASKS IN SCHEMA DEV_LANDING.VIRTUOUS;
-SELECT
-    "database_name",
-    "schema_name",
-    "name",
-    "owner",
-    "warehouse",
-    "state",
-    "schedule",
-    "predecessors"
-FROM TABLE(RESULT_SCAN(LAST_QUERY_ID()))
-ORDER BY "name";
-SHOW TASKS IN SCHEMA DEV_DATA_TELEMETRY.TASK_MONITOR;
-SELECT
-    "name",
-    "owner",
-    "warehouse",
-    "state",
-    "schedule",
-    "predecessors"
-FROM TABLE(RESULT_SCAN(LAST_QUERY_ID()))
-ORDER BY "name";
 SELECT
     DATABASE_NAME,
     SCHEMA_NAME,
